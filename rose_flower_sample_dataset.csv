@@ -1,0 +1,121 @@
+Rose_ID,Rose_Variety,Flower_Color,Petal_Length_cm,Petal_Width_cm,Stem_Length_cm,Petal_Count,Fragrance_Level,Sunlight_Requirement,Water_Requirement,Bloom_Season,Freshness_Status,Price_INR
+1,Miniature,Orange,2.8,4.2,61.8,38,Strong,Full Sun,Low,Winter,Fresh,83.34
+2,Climbing,Pink,5.2,4.8,20.1,40,Medium,Partial Shade,Moderate,Spring,Fresh,45.58
+3,Grandiflora,Pink,2.2,4.9,36.3,63,Medium,Partial Shade,Low,Monsoon,Moderate,86.43
+4,Hybrid Tea,Pink,6.3,4.9,76.6,28,Strong,Partial Shade,High,Winter,Fresh,66.99
+5,Grandiflora,Red,3.2,3.8,41.8,25,Strong,Partial Shade,Moderate,Spring,Wilted,96.39
+6,Floribunda,Pink,6.0,3.6,84.5,27,Medium,Partial Shade,Low,Summer,Fresh,55.81
+7,Floribunda,Orange,4.6,4.9,62.5,64,Strong,Full Sun,Low,Spring,Fresh,59.46
+8,Hybrid Tea,Yellow,3.3,1.5,33.9,27,Mild,Full Sun,High,Spring,Wilted,83.36
+9,Miniature,Red,4.8,2.7,24.4,42,Mild,Full Sun,High,Winter,Fresh,108.16
+10,Hybrid Tea,White,2.5,4.0,73.3,45,Strong,Partial Shade,High,Monsoon,Fresh,59.89
+11,Floribunda,Yellow,2.5,1.6,64.5,51,Mild,Full Sun,High,Monsoon,Fresh,94.33
+12,Miniature,Orange,2.3,2.5,31.3,21,Medium,Partial Shade,Low,Spring,Moderate,99.39
+13,Miniature,Yellow,6.0,3.4,76.5,47,Medium,Partial Shade,Low,Spring,Fresh,59.85
+14,Miniature,Orange,5.9,1.5,55.8,28,Medium,Full Sun,High,Summer,Fresh,114.01
+15,Hybrid Tea,Yellow,3.6,4.9,87.4,58,Medium,Full Sun,Low,Spring,Wilted,43.01
+16,Floribunda,Pink,3.8,1.6,44.2,20,Strong,Partial Shade,Low,Winter,Fresh,73.05
+17,Miniature,White,3.7,2.3,76.2,24,Medium,Partial Shade,Moderate,Monsoon,Moderate,98.83
+18,Hybrid Tea,Yellow,4.3,3.9,80.1,55,Strong,Full Sun,High,Monsoon,Fresh,25.1
+19,Hybrid Tea,Red,3.8,3.3,78.6,30,Medium,Full Sun,Moderate,Monsoon,Fresh,88.06
+20,Miniature,Pink,6.4,3.3,38.3,20,Strong,Partial Shade,Low,Spring,Moderate,34.81
+21,Hybrid Tea,White,5.2,4.5,79.9,52,Medium,Full Sun,Low,Winter,Moderate,85.24
+22,Grandiflora,Red,5.0,1.5,31.3,37,Medium,Full Sun,Low,Spring,Fresh,16.9
+23,Climbing,Yellow,3.6,4.1,70.5,52,Medium,Full Sun,High,Summer,Fresh,40.62
+24,Climbing,White,6.0,3.7,75.6,49,Medium,Full Sun,Low,Spring,Fresh,67.42
+25,Miniature,White,5.5,1.7,89.6,49,None,Full Sun,Moderate,Monsoon,Moderate,115.07
+26,Climbing,Red,4.5,3.5,88.6,40,Strong,Full Sun,High,Winter,Fresh,56.44
+27,Floribunda,White,4.6,1.8,63.1,41,Medium,Full Sun,High,Summer,Moderate,92.78
+28,Hybrid Tea,Red,5.2,2.8,40.6,45,Mild,Full Sun,Low,Winter,Fresh,67.66
+29,Climbing,Yellow,4.9,4.0,75.7,31,Mild,Full Sun,Moderate,Summer,Fresh,85.56
+30,Grandiflora,Red,2.7,4.9,78.7,41,Strong,Partial Shade,Moderate,Monsoon,Fresh,28.34
+31,Hybrid Tea,Orange,3.2,4.9,52.0,25,Strong,Partial Shade,Moderate,Monsoon,Moderate,29.53
+32,Climbing,Pink,4.3,2.6,75.7,38,Medium,Full Sun,Moderate,Spring,Fresh,23.49
+33,Hybrid Tea,Yellow,3.8,2.1,31.0,53,Strong,Partial Shade,Low,Winter,Wilted,82.02
+34,Climbing,Orange,4.8,3.0,37.3,35,Strong,Partial Shade,Low,Spring,Fresh,19.83
+35,Hybrid Tea,Yellow,2.8,1.6,73.4,40,Medium,Full Sun,Moderate,Summer,Fresh,20.05
+36,Climbing,Yellow,2.2,2.8,63.8,51,Mild,Full Sun,Low,Winter,Fresh,114.11
+37,Floribunda,Red,5.9,3.7,76.1,31,Medium,Partial Shade,Low,Spring,Moderate,101.17
+38,Miniature,White,5.7,3.8,34.5,48,Strong,Full Sun,Moderate,Summer,Fresh,79.92
+39,Hybrid Tea,Pink,3.4,4.5,21.6,53,Strong,Full Sun,Moderate,Spring,Fresh,113.35
+40,Miniature,Red,5.6,2.5,32.4,28,Medium,Full Sun,Low,Monsoon,Fresh,54.06
+41,Climbing,Yellow,3.9,4.1,72.8,60,Medium,Full Sun,Moderate,Winter,Moderate,48.61
+42,Grandiflora,White,3.8,1.5,83.4,31,Medium,Partial Shade,Moderate,Monsoon,Wilted,75.21
+43,Climbing,Orange,3.3,2.7,67.1,55,None,Partial Shade,Low,Monsoon,Fresh,66.91
+44,Floribunda,Orange,5.3,3.4,69.4,31,Mild,Partial Shade,Low,Spring,Moderate,59.74
+45,Floribunda,Red,5.7,4.0,25.7,56,Strong,Partial Shade,Low,Spring,Moderate,39.85
+46,Hybrid Tea,Orange,5.4,2.8,25.8,63,Medium,Full Sun,Moderate,Summer,Fresh,60.62
+47,Climbing,Orange,3.8,3.5,71.9,27,Strong,Full Sun,High,Spring,Moderate,39.94
+48,Hybrid Tea,Yellow,3.3,4.5,35.7,25,Mild,Full Sun,Low,Spring,Fresh,19.56
+49,Climbing,White,6.1,2.4,68.7,37,Strong,Full Sun,Moderate,Monsoon,Fresh,80.89
+50,Grandiflora,Red,6.1,4.9,24.1,57,Medium,Partial Shade,Low,Winter,Fresh,82.92
+51,Floribunda,Yellow,4.6,1.8,88.2,46,Mild,Full Sun,Low,Spring,Fresh,78.29
+52,Climbing,Orange,6.1,4.4,86.5,24,Medium,Partial Shade,Moderate,Winter,Moderate,72.92
+53,Climbing,Red,5.5,3.2,89.0,30,Medium,Full Sun,Low,Summer,Moderate,74.75
+54,Hybrid Tea,Pink,2.2,2.0,21.0,25,Mild,Full Sun,High,Spring,Wilted,73.32
+55,Climbing,Orange,6.3,4.5,37.3,33,Strong,Full Sun,High,Spring,Fresh,39.01
+56,Hybrid Tea,Pink,3.6,1.9,67.0,53,Medium,Full Sun,High,Summer,Moderate,72.95
+57,Climbing,White,3.8,2.0,22.0,34,Mild,Partial Shade,Moderate,Monsoon,Fresh,29.32
+58,Miniature,Pink,3.6,3.6,47.5,46,Strong,Partial Shade,Low,Summer,Fresh,110.6
+59,Floribunda,White,5.1,4.3,52.2,36,Medium,Partial Shade,Low,Summer,Fresh,51.48
+60,Grandiflora,White,3.1,1.8,29.0,35,Strong,Partial Shade,Low,Monsoon,Moderate,69.1
+61,Floribunda,Orange,2.9,1.6,31.8,47,Medium,Partial Shade,Low,Summer,Fresh,63.38
+62,Floribunda,Pink,2.6,2.7,42.5,45,Mild,Full Sun,Moderate,Monsoon,Fresh,31.48
+63,Climbing,Red,3.2,4.3,72.4,34,Medium,Partial Shade,Moderate,Summer,Fresh,53.74
+64,Floribunda,Orange,2.3,2.0,29.3,22,Mild,Partial Shade,High,Monsoon,Fresh,106.06
+65,Grandiflora,White,3.1,2.4,46.4,29,Medium,Full Sun,High,Summer,Fresh,27.58
+66,Hybrid Tea,Orange,4.7,3.9,75.2,64,Medium,Partial Shade,High,Summer,Fresh,93.27
+67,Hybrid Tea,Yellow,2.6,2.5,45.4,45,Medium,Full Sun,High,Spring,Fresh,113.04
+68,Climbing,Orange,2.7,2.4,31.2,30,Strong,Partial Shade,High,Winter,Moderate,23.42
+69,Grandiflora,Orange,6.4,1.9,47.8,47,None,Full Sun,Moderate,Summer,Fresh,32.94
+70,Grandiflora,Red,5.2,3.4,53.4,64,Mild,Partial Shade,Moderate,Summer,Moderate,35.95
+71,Miniature,Red,4.4,4.0,73.7,57,Medium,Full Sun,High,Winter,Fresh,77.36
+72,Floribunda,Pink,4.5,3.4,34.1,59,Mild,Full Sun,High,Spring,Fresh,27.25
+73,Grandiflora,Red,5.8,4.1,48.6,30,None,Partial Shade,High,Monsoon,Wilted,90.77
+74,Miniature,Orange,2.6,4.3,34.1,49,Mild,Full Sun,Low,Monsoon,Moderate,69.92
+75,Miniature,Red,5.9,2.9,77.2,58,Mild,Partial Shade,High,Spring,Fresh,93.5
+76,Hybrid Tea,Red,3.6,2.9,57.2,59,Strong,Full Sun,High,Summer,Wilted,80.91
+77,Floribunda,Yellow,5.6,3.7,57.3,58,Medium,Full Sun,Moderate,Spring,Fresh,41.09
+78,Hybrid Tea,Yellow,4.6,4.2,81.4,52,Strong,Full Sun,High,Monsoon,Moderate,28.39
+79,Climbing,Orange,4.2,2.9,74.0,46,Medium,Full Sun,Moderate,Monsoon,Fresh,101.81
+80,Floribunda,Pink,6.3,2.0,61.0,37,Medium,Full Sun,High,Winter,Fresh,111.47
+81,Climbing,Orange,5.2,2.0,60.3,28,Medium,Full Sun,Moderate,Winter,Moderate,110.62
+82,Hybrid Tea,Orange,6.4,4.4,28.7,20,Mild,Full Sun,High,Winter,Fresh,54.83
+83,Climbing,Red,2.9,4.3,62.3,54,Medium,Full Sun,Moderate,Monsoon,Wilted,63.9
+84,Grandiflora,Pink,6.1,3.6,22.3,43,Medium,Partial Shade,Moderate,Spring,Wilted,53.05
+85,Grandiflora,Pink,2.1,3.8,32.5,39,Medium,Partial Shade,Moderate,Summer,Fresh,119.67
+86,Hybrid Tea,Red,3.4,2.9,49.9,38,Medium,Partial Shade,Low,Spring,Fresh,64.57
+87,Grandiflora,Pink,3.3,4.0,56.9,47,Medium,Partial Shade,Moderate,Monsoon,Fresh,34.1
+88,Climbing,White,3.7,2.4,65.1,52,Strong,Partial Shade,Moderate,Monsoon,Moderate,17.85
+89,Grandiflora,White,4.3,3.6,43.7,56,Strong,Full Sun,High,Winter,Fresh,40.53
+90,Grandiflora,Yellow,6.2,2.0,48.4,37,Strong,Full Sun,Low,Monsoon,Moderate,27.89
+91,Grandiflora,Yellow,4.9,4.0,83.7,24,Medium,Partial Shade,High,Summer,Fresh,18.59
+92,Miniature,Orange,3.6,4.2,45.4,63,Strong,Partial Shade,Moderate,Winter,Fresh,106.19
+93,Grandiflora,Red,4.2,3.3,71.9,21,Medium,Full Sun,Low,Summer,Fresh,59.28
+94,Floribunda,Pink,6.1,3.9,67.8,25,None,Full Sun,Moderate,Winter,Fresh,22.05
+95,Climbing,Red,4.2,4.0,27.5,41,Strong,Full Sun,High,Summer,Moderate,41.33
+96,Climbing,Red,4.2,3.5,78.7,40,Medium,Partial Shade,Moderate,Winter,Fresh,115.66
+97,Hybrid Tea,White,2.4,4.2,24.8,30,Strong,Partial Shade,Low,Monsoon,Fresh,74.47
+98,Floribunda,Orange,4.2,2.4,57.8,38,Medium,Full Sun,Low,Summer,Wilted,31.24
+99,Hybrid Tea,Pink,4.1,2.7,44.6,20,Medium,Full Sun,Moderate,Spring,Fresh,101.01
+100,Climbing,Yellow,5.1,2.5,61.3,38,Medium,Full Sun,High,Spring,Fresh,114.77
+101,Hybrid Tea,Yellow,4.4,4.6,71.3,40,Mild,Full Sun,Moderate,Winter,Moderate,41.22
+102,Hybrid Tea,Yellow,3.0,5.0,86.1,51,Mild,Full Sun,Low,Monsoon,Fresh,64.69
+103,Climbing,Red,2.9,1.9,49.5,48,Medium,Partial Shade,High,Monsoon,Fresh,102.04
+104,Hybrid Tea,White,4.5,3.2,81.9,62,Medium,Full Sun,High,Winter,Fresh,99.42
+105,Miniature,Orange,5.0,4.1,56.4,64,Medium,Partial Shade,Moderate,Monsoon,Fresh,118.99
+106,Grandiflora,Orange,4.4,4.8,75.9,58,Strong,Full Sun,Moderate,Spring,Fresh,65.39
+107,Hybrid Tea,Yellow,6.4,4.2,49.2,58,Medium,Full Sun,Moderate,Spring,Fresh,52.24
+108,Floribunda,Yellow,5.2,3.6,39.4,34,Medium,Full Sun,Low,Winter,Fresh,115.42
+109,Climbing,Orange,3.2,3.6,88.8,43,Medium,Full Sun,Moderate,Spring,Moderate,21.82
+110,Miniature,Orange,4.9,3.6,55.9,29,Strong,Full Sun,Moderate,Spring,Fresh,96.86
+111,Climbing,Orange,4.8,2.3,56.3,39,None,Full Sun,High,Summer,Fresh,66.57
+112,Hybrid Tea,White,5.7,2.3,35.7,44,Medium,Partial Shade,Low,Summer,Fresh,56.07
+113,Grandiflora,Yellow,4.1,1.7,79.7,61,Mild,Partial Shade,Low,Spring,Moderate,44.55
+114,Miniature,White,5.3,3.2,25.7,32,Mild,Full Sun,Low,Summer,Fresh,65.46
+115,Climbing,White,5.7,2.7,67.5,46,Mild,Full Sun,Moderate,Winter,Moderate,84.14
+116,Hybrid Tea,White,5.9,4.0,78.6,44,None,Partial Shade,High,Monsoon,Moderate,31.65
+117,Grandiflora,Orange,5.9,1.6,77.8,29,Mild,Full Sun,Moderate,Monsoon,Fresh,100.89
+118,Climbing,Orange,3.2,2.2,25.9,46,None,Full Sun,High,Summer,Fresh,71.7
+119,Grandiflora,White,5.4,3.4,87.4,47,Medium,Partial Shade,Low,Spring,Moderate,33.24
+120,Miniature,Pink,6.3,2.1,74.0,36,Medium,Full Sun,Moderate,Summer,Fresh,104.5
